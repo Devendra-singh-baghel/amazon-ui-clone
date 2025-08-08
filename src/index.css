@@ -1,0 +1,37 @@
+@import url('https://fonts.cdnfonts.com/css/amazon-ember');
+
+@import "tailwindcss";
+
+* {
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+.carousel-prev {
+    filter: drop-shadow(-2px 0px 0px rgba(0, 0, 0, 1));
+}
+
+.carousel-next {
+    filter: drop-shadow(3px 0px 0px rgba(0, 0, 0, 1));
+}
+
+.footer li:hover {
+    text-decoration: underline;
+}
+
+.footer li{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer li h5{
+    color: #e5e7eb;
+}
+
+.footer li span{
+    color: #99a1af;
+}
+
+.signincard li:hover{
+    text-decoration: underline;
+    color: #ff6a00;
+}
